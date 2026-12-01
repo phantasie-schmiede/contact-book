@@ -1,0 +1,7 @@
+.contact-list-item {
+  display: flex;
+
+  &[data-psbits-filter-match="false"] {
+    display: none;
+  }
+}
