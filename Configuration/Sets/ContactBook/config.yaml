@@ -1,0 +1,4 @@
+dependencies:
+  - psbits/frontend-templates
+label: 'PSBits Contact Book'
+name: psbits/contact-book

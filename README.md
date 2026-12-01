@@ -66,8 +66,9 @@ caches using your usual deployment workflow.
 
 ### TypoScript and storage
 
-Ensure that the extension's TypoScript constants and setup are included in your
-site configuration. The entry points are:
+The extension ships the site set `psbits/contact-book`. List it in the
+`dependencies` of your site configuration to include the TypoScript constants
+and setup automatically. Alternatively, include the entry points directly:
 
 - `EXT:contact_book/Configuration/TypoScript/constants.typoscript`
 - `EXT:contact_book/Configuration/TypoScript/setup.typoscript`
